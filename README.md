@@ -1,7 +1,10 @@
 # Pencil Design Skill
 
-> ⚠️ **Disclaimer:** This repository has moved. Please use:
-> `npx skills add https://github.com/chiroro-jr/skills/pencil-design`
+> ⚠️ **Repository moved:** This project is now maintained at
+> `https://github.com/chiroro-jr/skills/pencil-design`.
+>
+> Install it with:
+> `npx skills add https://github.com/chiroro-jr/skills --skill pencil-design`
 
 An [Agent Skills](https://agentskills.io) skill for designing production-quality UIs in [Pencil](https://pencil.dev) and generating clean, maintainable code.
 
@@ -20,23 +23,23 @@ This skill helps AI agents work effectively with Pencil (`.pen` files) — a vec
 ### Via opencode CLI
 
 ```bash
-npx skills add chiroro-jr/pencil-design-skill
+npx skills add https://github.com/chiroro-jr/skills --skill pencil-design
 ```
 
 ### Manual Installation
 
-1. Clone this repository into your skills directory:
+1. Clone the new repository into your skills directory:
 ```bash
-git clone https://github.com/chiroro-jr/pencil-design-skill.git ~/.agents/skills/pencil-design
+git clone https://github.com/chiroro-jr/skills.git ~/.agents/skills/chiroro-skills
 ```
 
 2. Register the skill in `.skill-lock.json`:
 ```json
 "pencil-design": {
-  "source": "chiroro-jr/pencil-design-skill",
+  "source": "chiroro-jr/skills",
   "sourceType": "github",
-  "sourceUrl": "https://github.com/chiroro-jr/pencil-design-skill.git",
-  "skillPath": "SKILL.md",
+  "sourceUrl": "https://github.com/chiroro-jr/skills.git",
+  "skillPath": "pencil-design/SKILL.md",
   "skillFolderHash": "<latest-commit-hash>",
   "installedAt": "<timestamp>",
   "updatedAt": "<timestamp>"
