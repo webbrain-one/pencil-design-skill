@@ -1,5 +1,8 @@
 # Pencil Design Skill
 
+> ⚠️ **Disclaimer:** This repository has moved. Please use:
+> `npx skills add https://github.com/chiroro-jr/skills/pencil-design`
+
 An [Agent Skills](https://agentskills.io) skill for designing production-quality UIs in [Pencil](https://pencil.dev) and generating clean, maintainable code.
 
 ## Overview
