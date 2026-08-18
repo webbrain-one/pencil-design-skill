@@ -192,4 +192,4 @@ Summary:
 - [Variables](https://docs.pencil.dev/core-concepts/variables)
 - [Components](https://docs.pencil.dev/core-concepts/components)
 - [Design to Code](https://docs.pencil.dev/design-and-code/design-to-code)
-- [Styles and UI Kits](https://docs.pencil.dev/design-and-code/styles-and-ui-kits)
+- [Styles and UI Kits](https://docs.pencil.dev/core-concepts/styles)
