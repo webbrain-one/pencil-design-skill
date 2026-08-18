@@ -1,3 +1,5 @@
+
+
 # Pencil Design Skill
 
 > ⚠️ **Repository moved:** This project is now maintained at
@@ -28,7 +30,7 @@ npx skills add https://github.com/chiroro-jr/skills --skill pencil-design
 
 ### Manual Installation
 
-1. Clone the new repository into your skills directory:
+1. Clone the new repository into your skills directory (the skill is in the `pencil-design/` subdirectory):
 ```bash
 git clone https://github.com/chiroro-jr/skills.git ~/.agents/skills/chiroro-skills
 ```
